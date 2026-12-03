@@ -1,0 +1,12 @@
+[
+  {
+    "host": "WKSTN-01",
+    "process": "powershell.exe",
+    "command_line": "powershell.exe -NoProfile -Command Get-Process"
+  },
+  {
+    "host": "WKSTN-02",
+    "process": "notepad.exe",
+    "command_line": "notepad.exe notes.txt"
+  }
+]
